@@ -259,7 +259,7 @@ export default function Home() {
           </div>
           <div className="practice-grid">
             {practiceCards.map((card) => (
-              <article className="practice-card" key={card.title}>
+              <a className="practice-card" href={card.href} key={card.title}>
                 <div className="practice-card__top">
                   <span className="practice-card__category">{card.category}</span>
                 </div>
@@ -270,14 +270,10 @@ export default function Home() {
                 </span>
                 <h3>{card.title}</h3>
                 <p>{card.description}</p>
-                <a
-                  href={card.href}
-                  target={card.href.startsWith("https:") ? "_blank" : undefined}
-                  rel={card.href.startsWith("https:") ? "noreferrer" : undefined}
-                >
+                <span className="practice-card__action">
                   {card.action} <span aria-hidden="true">↗</span>
-                </a>
-              </article>
+                </span>
+              </a>
             ))}
           </div>
         </div>

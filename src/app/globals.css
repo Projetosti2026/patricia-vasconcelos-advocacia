@@ -686,11 +686,20 @@ summary:focus-visible {
   border: 1px solid rgb(201 153 45 / 24%);
   border-radius: var(--radius-card);
   background: var(--paper);
-  transition: background-color 220ms ease;
+  color: inherit;
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease,
+    transform 220ms ease,
+    box-shadow 220ms ease;
 }
 
-.practice-card:hover {
+.practice-card:hover,
+.practice-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: rgb(201 153 45 / 55%);
   background: #f0ede4;
+  box-shadow: 0 12px 28px rgb(6 61 56 / 8%);
 }
 
 .practice-card__top {
@@ -745,7 +754,7 @@ summary:focus-visible {
   line-height: 1.7;
 }
 
-.practice-card > a {
+.practice-card__action {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -755,12 +764,13 @@ summary:focus-visible {
   font-weight: 700;
 }
 
-.practice-card > a span {
+.practice-card__action span {
   color: var(--gold);
   transition: transform 180ms ease;
 }
 
-.practice-card > a:hover span {
+.practice-card:hover .practice-card__action span,
+.practice-card:focus-visible .practice-card__action span {
   transform: translate(2px, -2px);
 }
 
