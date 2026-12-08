@@ -940,7 +940,7 @@ summary:focus-visible {
 }
 
 .commitment {
-  padding-block: clamp(4.5rem, 8vw, 7rem);
+  padding-block: clamp(3.5rem, 5.5vw, 5rem);
 }
 
 .commitment__inner {
@@ -1130,7 +1130,7 @@ summary:focus-visible {
 .contact {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(5rem, 9vw, 8rem);
+  padding-block: clamp(4rem, 6vw, 5.5rem);
 }
 
 .contact__inner {
@@ -1457,6 +1457,14 @@ summary:focus-visible {
 
   .page-shell {
     width: min(100% - 2.25rem, 600px);
+  }
+
+  .contact {
+    padding-block: 3rem;
+  }
+
+  .commitment {
+    padding-block: 3rem;
   }
 
   .commitment__inner {

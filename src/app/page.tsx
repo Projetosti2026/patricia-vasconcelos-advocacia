@@ -366,8 +366,6 @@ export default function Home() {
         );
       })}
 
-      <CommitmentSection />
-
       <section className="contact section-light" id="contato" aria-labelledby="contact-title">
         <div className="contact__watermark" aria-hidden="true">
           <Image
@@ -437,6 +435,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <CommitmentSection />
 
       <section className="security section-dark" aria-labelledby="security-title">
         <div className="page-shell security__inner">
