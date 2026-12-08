@@ -939,6 +939,194 @@ summary:focus-visible {
   content: "";
 }
 
+.commitment {
+  padding-block: clamp(4.5rem, 8vw, 7rem);
+}
+
+.commitment__inner {
+  display: grid;
+  justify-items: center;
+  gap: 2rem;
+}
+
+.commitment__heading {
+  max-width: 680px;
+  text-align: center;
+}
+
+.commitment__heading h2 {
+  margin: 0;
+  color: var(--forest);
+  font-family: var(--display);
+  font-size: clamp(2.1rem, 4.5vw, 3.5rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.commitment__heading > p:last-child {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+}
+
+.commitment__tabs {
+  display: flex;
+  justify-content: center;
+  gap: clamp(1.5rem, 7vw, 6rem);
+  width: 100%;
+}
+
+.commitment__tab {
+  display: grid;
+  justify-items: center;
+  gap: 0.7rem;
+  min-width: 112px;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: var(--radius-panel);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font: 600 0.9rem/1.4 var(--sans);
+  transition:
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.commitment__tab:hover {
+  color: var(--forest);
+  transform: translateY(-2px);
+}
+
+.commitment__tab:focus-visible,
+.commitment__panel:focus-visible,
+.commitment__review:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 5px;
+}
+
+.commitment__circle {
+  display: grid;
+  width: clamp(76px, 10vw, 100px);
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgb(201 153 45 / 48%);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--gold);
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.commitment__circle svg {
+  width: 48%;
+  height: 48%;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.35;
+}
+
+.commitment__tab.is-selected {
+  color: var(--forest);
+}
+
+.commitment__tab.is-selected .commitment__circle {
+  transform: scale(1.06);
+  background: var(--forest);
+  color: var(--gold);
+  box-shadow: 0 0 0 5px rgb(201 153 45 / 13%);
+}
+
+.commitment__panel {
+  position: relative;
+  display: grid;
+  min-height: 142px;
+  align-content: center;
+  justify-items: center;
+  width: min(100%, 760px);
+  padding: 1.5rem 3rem;
+  border: 1px solid rgb(201 153 45 / 35%);
+  border-radius: var(--radius-card);
+  background: var(--paper);
+  text-align: center;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.commitment__panel .eyebrow {
+  margin-bottom: 0.35rem;
+}
+
+.commitment__panel > p:nth-child(2) {
+  margin: 0;
+  color: var(--forest);
+  font-family: var(--display);
+  font-size: clamp(1.1rem, 2.3vw, 1.45rem);
+  line-height: 1.5;
+}
+
+.commitment__position {
+  position: absolute;
+  right: 1rem;
+  bottom: 0.65rem;
+  color: var(--muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+}
+
+.commitment__review {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: min(100%, 480px);
+  padding: 1rem 1.25rem;
+  border: 1px solid rgb(201 153 45 / 42%);
+  border-radius: var(--radius-card);
+  background: var(--forest);
+  color: var(--paper);
+  transition:
+    background 180ms ease,
+    transform 180ms ease;
+}
+
+.commitment__review:hover {
+  transform: translateY(-2px);
+  background: #0a4c45;
+}
+
+.commitment__review > svg {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  stroke: var(--gold);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.commitment__review > span:nth-child(2) {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.commitment__review strong {
+  font-size: 0.88rem;
+}
+
+.commitment__review small {
+  color: rgb(255 253 248 / 72%);
+  font-size: 0.76rem;
+}
+
+.commitment__review-arrow {
+  margin-left: auto;
+  color: var(--gold);
+}
+
 .contact {
   position: relative;
   overflow: hidden;
@@ -1269,6 +1457,38 @@ summary:focus-visible {
 
   .page-shell {
     width: min(100% - 2.25rem, 600px);
+  }
+
+  .commitment__inner {
+    gap: 1.5rem;
+  }
+
+  .commitment__tabs {
+    gap: clamp(0.35rem, 4vw, 1.5rem);
+  }
+
+  .commitment__tab {
+    min-width: 0;
+    flex: 1 1 0;
+    font-size: 0.8rem;
+  }
+
+  .commitment__circle {
+    width: clamp(64px, 18vw, 84px);
+  }
+
+  .commitment__panel {
+    min-height: 150px;
+    padding: 1.35rem 1rem 1.6rem;
+  }
+
+  .commitment__review {
+    gap: 0.75rem;
+    padding: 0.9rem 1rem;
+  }
+
+  .commitment__review strong {
+    font-size: 0.82rem;
   }
 
   .site-header__inner {

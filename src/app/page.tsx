@@ -7,6 +7,7 @@ import {
   WHATSAPP_URL,
 } from "@/lib/site";
 import { additionalPracticeAreas } from "@/lib/practice-areas";
+import { CommitmentSection } from "@/components/commitment-section";
 
 const practiceCards = [
   {
@@ -364,6 +365,8 @@ export default function Home() {
           </section>
         );
       })}
+
+      <CommitmentSection />
 
       <section className="contact section-light" id="contato" aria-labelledby="contact-title">
         <div className="contact__watermark" aria-hidden="true">
