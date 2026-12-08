@@ -1028,15 +1028,16 @@ summary:focus-visible {
 }
 
 .security {
-  padding-block: 3.5rem;
+  padding-block: clamp(3.25rem, 6vw, 4.5rem);
 }
 
 .security__inner {
   display: grid;
-  grid-template-columns: 54px 1fr;
-  align-items: start;
+  grid-template-columns: 54px minmax(0, 1fr);
+  align-items: center;
   gap: 1.4rem;
   max-width: 900px;
+  margin-inline: auto;
 }
 
 .security__icon {
@@ -1454,6 +1455,26 @@ summary:focus-visible {
 
   .contact__inner {
     gap: 2rem;
+  }
+
+  .security {
+    padding-block: 3rem 6rem;
+  }
+
+  .security__inner {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 1.1rem;
+    text-align: center;
+  }
+
+  .security__inner > div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .security__inner p:last-child {
+    margin-inline: auto;
   }
 
   .contact-link {
