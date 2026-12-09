@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import Image from "next/image";
 
 const principles = [
   {
@@ -134,11 +135,23 @@ export function CommitmentSection() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <strong>Avalie nosso atendimento no Google</strong>
-          <small>Sua opinião é importante para nós.</small>
-          <span className="commitment__review-stars" role="img" aria-label="Cinco estrelas">
-            ★★★★★
+          <span className="commitment__review-brand" aria-hidden="true">
+            <Image
+              alt=""
+              className="commitment__review-google"
+              height={28}
+              src="/assets/google-g-icon-google-official.png"
+              width={28}
+            />
           </span>
+          <span className="commitment__review-content">
+            <strong>Avalie nosso atendimento no Google</strong>
+            <small>Sua opinião é importante para nós.</small>
+            <span className="commitment__review-stars" role="img" aria-label="Cinco estrelas">
+              ★★★★★
+            </span>
+          </span>
+          <span className="commitment__review-spacer" aria-hidden="true" />
         </a>
       </div>
     </section>
