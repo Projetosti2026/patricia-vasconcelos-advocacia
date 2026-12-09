@@ -254,9 +254,6 @@ export default function Home() {
                 Direito em suas <em>múltiplas dimensões</em>
               </h2>
             </div>
-            <p>
-              Conheça as áreas e a formação informadas. Cada situação é analisada individualmente.
-            </p>
           </div>
           <div className="practice-grid">
             {practiceCards.map((card) => (
