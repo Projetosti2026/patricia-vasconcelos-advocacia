@@ -287,7 +287,7 @@ export const additionalPracticeAreas = [
     id: "atuacao-judicial-extrajudicial",
     title: "Atuação Judicial e Extrajudicial",
     description:
-      "Os serviços compreendem tanto a atuação preventiva e extrajudicial quanto a atuação judicial, de acordo com a demanda e a estratégia jurídica definida para cada caso.",
+      "Os serviços abrangem medidas preventivas e extrajudiciais, bem como a representação em demandas judiciais, conforme as particularidades de cada caso e a estratégia jurídica adotada",
     groups: [
       {
         title: "Atuação preventiva e extrajudicial",
