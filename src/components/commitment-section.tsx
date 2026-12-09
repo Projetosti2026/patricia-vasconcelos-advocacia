@@ -146,7 +146,7 @@ export function CommitmentSection() {
           </span>
           <span className="commitment__review-content">
             <strong>Avalie nosso atendimento no Google</strong>
-            <small>Sua opinião é importante para nós.</small>
+            <small>Sua opinião é importante para nós</small>
             <span className="commitment__review-stars" role="img" aria-label="Cinco estrelas">
               ★★★★★
             </span>
