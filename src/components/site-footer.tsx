@@ -43,7 +43,7 @@ export function SiteFooter() {
         </a>
       </div>
       <div className="site-footer__bottom page-shell">
-        <span>Patricia Vasconcelos Advocacia</span>
+        <span>Advocacia Patrícia Vasconcelos</span>
         <span>Atuação em todo o Brasil</span>
       </div>
     </footer>
