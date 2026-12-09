@@ -19,7 +19,7 @@
 
 ## Canais confirmados pelo cliente
 
-E-mail `adv.patriciav@gmail.com`; Instagram `@adv_vasconcelos` (`https://www.instagram.com/adv_vasconcelos/`); telefone/WhatsApp `(61) 99158-7801`; link direto `https://wa.me/5561991587801`. Planejar links de e-mail e Instagram e botões de WhatsApp no cabeçalho, apresentação principal, contato e botão flutuante inferior direito.
+E-mail `adv.patriciav@gmail.com`; Instagram `@patricia.vasconcelos.adv` (`https://www.instagram.com/patricia.vasconcelos.adv?avpt=MTZtbG1odGtzMzN2bQ%3D%3D&utm_source=qr`); telefone/WhatsApp `(61) 99158-7801`; link direto `https://wa.me/5561991587801`. Planejar links de e-mail e Instagram e botões de WhatsApp no cabeçalho, apresentação principal, contato e botão flutuante inferior direito.
 
 ## Requisitos técnicos aprovados
 

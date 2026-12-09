@@ -1,9 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { EMAIL, WHATSAPP_URL } from "@/lib/site";
-
-const FOOTER_INSTAGRAM_URL =
-  "https://www.instagram.com/patricia.vasconcelos.adv?avpt=MTZtbG1odGtzMzN2bQ%3D%3D&utm_source=qr";
+import { EMAIL, INSTAGRAM_URL, WHATSAPP_URL } from "@/lib/site";
 
 export function SiteFooter() {
   return (
@@ -26,7 +23,7 @@ export function SiteFooter() {
           <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
           <a
             className="site-footer__instagram"
-            href={FOOTER_INSTAGRAM_URL}
+            href={INSTAGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
           >

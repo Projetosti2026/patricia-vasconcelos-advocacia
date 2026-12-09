@@ -427,7 +427,7 @@ export default function Home() {
                 </svg>
                 Instagram
               </span>
-              <span>@adv_vasconcelos</span>
+              <span>@patricia.vasconcelos.adv</span>
               <span className="contact-link__arrow" aria-hidden="true">
                 ↗
               </span>

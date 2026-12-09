@@ -1,6 +1,7 @@
 export const WHATSAPP_URL = "https://wa.me/5561991587801?text=Ol%C3%A1%2C%20preciso%20de%20atendimento.";
 export const EMAIL = "adv.patriciav@gmail.com";
-export const INSTAGRAM_URL = "https://www.instagram.com/adv_vasconcelos/";
+export const INSTAGRAM_URL =
+  "https://www.instagram.com/patricia.vasconcelos.adv?avpt=MTZtbG1odGtzMzN2bQ%3D%3D&utm_source=qr";
 
 export const institutionalText =
   "Atuação jurídica estratégica em diferentes áreas do Direito, nas esferas judicial e extrajudicial, representando pessoas físicas e jurídicas tanto na defesa de seus direitos quanto na busca pela satisfação dos interesses do cliente, seja no polo ativo ou passivo das demandas. Cada caso é conduzido com análise individualizada, planejamento jurídico e foco na solução mais adequada.";
