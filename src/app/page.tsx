@@ -88,19 +88,19 @@ const experiences = [
     acronym: "",
     name: "Advocacia Estratégica",
     description:
-      "Atuação na advocacia com abordagem estratégica e personalizada, pautada na análise jurídica criteriosa, na construção de soluções eficientes e na defesa dos interesses do cliente, com foco na condução técnica e responsável de cada demanda.",
+      "Atuação na advocacia em diferentes áreas do Direito, com atendimento em todo o território nacional e experiência na condução de demandas judiciais e extrajudiciais. A atuação abrange as áreas Previdenciária, Bancária, Cível, Trabalhista, de Família, Administrativa e Constitucional, com análise individualizada, planejamento jurídico e estratégias direcionadas às particularidades de cada demanda.",
   },
   {
     acronym: "TJDFT",
     name: "Tribunal de Justiça do Distrito Federal e dos Territórios",
     description:
-      "Atuação como conciliadora e mediadora, com experiência na condução de audiências, negociação e construção de acordos, buscando soluções consensuais e efetivas para a resolução de conflitos.",
+      "Experiência como conciliadora e mediadora, com atuação na condução de audiências, negociação e construção de acordos, especialmente na busca por soluções consensuais e efetivas para a resolução de conflitos.",
   },
   {
     acronym: "CADE",
     name: "Conselho Administrativo de Defesa Econômica",
     description:
-      "Experiência na área de contratos e gestão contratual, com atuação em atividades relacionadas à análise, acompanhamento e organização de instrumentos contratuais.",
+      "Experiência na área de contratos e gestão contratual, com participação em atividades de análise, acompanhamento e organização de instrumentos contratuais.",
   },
   {
     acronym: "AGU",
