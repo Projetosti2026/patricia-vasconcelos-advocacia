@@ -1,6 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { EMAIL, INSTAGRAM_URL, WHATSAPP_URL } from "@/lib/site";
+import { EMAIL, WHATSAPP_URL } from "@/lib/site";
+
+const FOOTER_INSTAGRAM_URL =
+  "https://www.instagram.com/patricia.vasconcelos.adv?avpt=MTZtbG1odGtzMzN2bQ%3D%3D&utm_source=qr";
 
 export function SiteFooter() {
   return (
@@ -21,8 +24,18 @@ export function SiteFooter() {
             WhatsApp · +55 61 99158-7801
           </a>
           <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-          <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer">
-            Instagram · @adv_vasconcelos
+          <a
+            className="site-footer__instagram"
+            href={FOOTER_INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none" />
+            </svg>
+            Instagram · @patricia.vasconcelos.adv
           </a>
         </div>
         <a className="site-footer__top" href="#inicio">

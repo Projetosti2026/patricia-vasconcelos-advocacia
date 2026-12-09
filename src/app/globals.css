@@ -1304,6 +1304,22 @@ summary:focus-visible {
   transition: color 180ms ease;
 }
 
+.site-footer__instagram {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.site-footer__instagram svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
 .site-footer__contact a:hover,
 .site-footer__top:hover {
   color: var(--gold);
