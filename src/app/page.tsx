@@ -447,10 +447,10 @@ export default function Home() {
             <p className="eyebrow eyebrow--gold">Segurança</p>
             <h2 id="security-title">Atenção aos canais oficiais</h2>
             <p>
-              Nossa comunicação é realizada exclusivamente por meio dos canais oficiais de
-              atendimento divulgados neste site. Não solicitamos pagamentos, transferências ou
-              depósitos por contatos de terceiros. Em caso de dúvida, confirme sempre a
-              autenticidade do contato pelos nossos canais oficiais.
+              A comunicação é realizada exclusivamente pelos canais oficiais de atendimento
+              divulgados neste site. Não são solicitados pagamentos, transferências ou depósitos
+              por meio de contatos de terceiros. Em caso de dúvida, confirme sempre a
+              autenticidade do contato pelos canais oficiais.
             </p>
           </div>
         </div>
