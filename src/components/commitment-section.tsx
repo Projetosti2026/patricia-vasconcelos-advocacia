@@ -134,15 +134,10 @@ export function CommitmentSection() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
-            <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
-          </svg>
-          <span>
-            <strong>Avalie nosso atendimento no Google</strong>
-            <small>Sua opinião é importante para nós.</small>
-          </span>
-          <span className="commitment__review-arrow" aria-hidden="true">
-            ↗
+          <strong>Avalie nosso atendimento no Google</strong>
+          <small>Sua opinião é importante para nós.</small>
+          <span className="commitment__review-stars" role="img" aria-label="Cinco estrelas">
+            ★★★★★
           </span>
         </a>
       </div>
