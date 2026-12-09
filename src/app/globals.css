@@ -1442,6 +1442,26 @@ summary:focus-visible {
   }
 }
 
+.hero__intro,
+.hero__portrait-caption span,
+.institutional__statement p,
+.about__intro > p:not(.eyebrow),
+.experience-card p,
+.section-heading--split > p,
+.practice-card > p,
+.legal-area__heading > p:last-child,
+.section-heading--dark > p:last-child,
+.commitment__heading > p:last-child,
+.commitment__panel > p:nth-child(2),
+.commitment__review small,
+.contact__copy > p:not(.eyebrow),
+.security__inner p:last-child {
+  max-width: 100%;
+  line-height: 1.8;
+  text-align: justify;
+  text-align-last: left;
+}
+
 @media (max-width: 980px) {
   .hero__inner {
     grid-template-columns: 1fr 0.8fr;
@@ -1656,8 +1676,26 @@ summary:focus-visible {
   .institutional__statement p {
     margin: 1.25rem auto 0;
     font-size: 0.95rem;
-    line-height: 1.85;
+    line-height: 1.8;
     text-align: left;
+  }
+
+  .hero__intro,
+  .hero__portrait-caption span,
+  .institutional__statement p,
+  .about__intro > p:not(.eyebrow),
+  .experience-card p,
+  .section-heading--split > p,
+  .practice-card > p,
+  .legal-area__heading > p:last-child,
+  .section-heading--dark > p:last-child,
+  .commitment__heading > p:last-child,
+  .commitment__panel > p:nth-child(2),
+  .commitment__review small,
+  .contact__copy > p:not(.eyebrow),
+  .security__inner p:last-child {
+    text-align: left;
+    text-align-last: left;
   }
 
   .institutional__ornament {
