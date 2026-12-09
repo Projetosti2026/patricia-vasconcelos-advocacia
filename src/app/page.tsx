@@ -190,7 +190,7 @@ export default function Home() {
           <p className="eyebrow">Atuação jurídica</p>
           <div className="institutional__statement">
             <h2 id="institutional-title">
-              Uma atuação construída com <em>análise e estratégia.</em>
+              Uma atuação construída com <em>análise e estratégia</em>
             </h2>
             <p>{institutionalText}</p>
           </div>

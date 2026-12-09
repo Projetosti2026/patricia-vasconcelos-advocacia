@@ -4,7 +4,7 @@ export const INSTAGRAM_URL =
   "https://www.instagram.com/patricia.vasconcelos.adv?avpt=MTZtbG1odGtzMzN2bQ%3D%3D&utm_source=qr";
 
 export const institutionalText =
-  "Atuação jurídica estratégica em diferentes áreas do Direito, nas esferas judicial e extrajudicial, representando pessoas físicas e jurídicas tanto na defesa de seus direitos quanto na busca pela satisfação dos interesses do cliente, seja no polo ativo ou passivo das demandas. Cada caso é conduzido com análise individualizada, planejamento jurídico e foco na solução mais adequada.";
+  "Atuação jurídica estratégica em diferentes áreas do Direito, nas esferas judicial e extrajudicial, com representação de pessoas físicas e jurídicas na defesa de seus direitos e na busca pela satisfação de seus interesses, tanto no polo ativo quanto no passivo. Cada demanda recebe análise individualizada, planejamento jurídico e condução estratégica, sempre em busca da solução mais adequada ao caso";
 
 export const previdenciaryGroups = [
   {
