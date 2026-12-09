@@ -42,6 +42,7 @@ export function SiteFooter() {
       <div className="site-footer__bottom page-shell">
         <span>Advocacia Patrícia Vasconcelos</span>
         <span>Atuação em todo o Brasil</span>
+        <span>© 2026 Advocacia Patrícia Vasconcelos. Todos os direitos reservados.</span>
       </div>
     </footer>
   );
