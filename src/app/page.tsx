@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { TrackedWhatsAppLink } from "@/components/tracked-whatsapp-link";
 import {
   EMAIL,
   INSTAGRAM_URL,
@@ -139,14 +140,14 @@ export default function Home() {
               de cada cliente.
             </p>
             <div className="hero__actions">
-              <a
+              <TrackedWhatsAppLink
                 className="button button--gold hero__contact-button"
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noreferrer"
               >
                 Atendimento <span aria-hidden="true">↗</span>
-              </a>
+              </TrackedWhatsAppLink>
               <a className="button button--outline hero__areas-button" href="#areas">
                 Áreas de atuação <span aria-hidden="true">↓</span>
               </a>
@@ -379,17 +380,22 @@ export default function Home() {
             <p className="eyebrow">Canais oficiais</p>
             <h2 id="contact-title">Vamos conversar?</h2>
             <p>Atendimento em todo o Brasil.</p>
-            <a
+            <TrackedWhatsAppLink
               className="button button--forest"
               href={WHATSAPP_URL}
               target="_blank"
               rel="noreferrer"
             >
               Fale pelo WhatsApp <span aria-hidden="true">↗</span>
-            </a>
+            </TrackedWhatsAppLink>
           </div>
           <div className="contact__details">
-            <a className="contact-link" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
+            <TrackedWhatsAppLink
+              className="contact-link"
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
+            >
               <span className="contact-link__label">
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
                   <path d="M20.1 11.8a8.1 8.1 0 0 1-12 7.1L4 20l1.1-4a8.1 8.1 0 1 1 15-4.2Z" />
@@ -401,7 +407,7 @@ export default function Home() {
               <span className="contact-link__arrow" aria-hidden="true">
                 ↗
               </span>
-            </a>
+            </TrackedWhatsAppLink>
             <a className="contact-link" href={`mailto:${EMAIL}`}>
               <span className="contact-link__label">
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { TrackedWhatsAppLink } from "@/components/tracked-whatsapp-link";
 import { EMAIL, INSTAGRAM_URL, WHATSAPP_URL } from "@/lib/site";
 
 export function SiteFooter() {
@@ -17,9 +18,9 @@ export function SiteFooter() {
         </Link>
         <div className="site-footer__contact">
           <p className="eyebrow eyebrow--gold">Canais oficiais</p>
-          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">
+          <TrackedWhatsAppLink href={WHATSAPP_URL} target="_blank" rel="noreferrer">
             WhatsApp · +55 61 99158-7801
-          </a>
+          </TrackedWhatsAppLink>
           <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
           <a
             className="site-footer__instagram"
