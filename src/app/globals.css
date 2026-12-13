@@ -293,7 +293,6 @@ summary:focus-visible {
   position: relative;
   z-index: 2;
   max-width: 650px;
-  animation: rise-in 650ms both;
 }
 
 .eyebrow {
@@ -416,7 +415,6 @@ summary:focus-visible {
   width: min(100%, 440px);
   justify-self: center;
   padding: 0 1.2rem 1.2rem 0;
-  animation: rise-in 750ms 100ms both;
 }
 
 .hero__portrait-frame {
@@ -427,6 +425,7 @@ summary:focus-visible {
   left: 1.2rem;
   border: 1px solid rgb(201 153 45 / 60%);
   border-radius: var(--radius-card);
+  animation: rise-in 750ms 100ms both;
 }
 
 .hero__portrait {

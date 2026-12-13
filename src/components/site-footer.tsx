@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FadeIn } from "@/components/motion-animations";
 import { TrackedWhatsAppLink } from "@/components/tracked-whatsapp-link";
 import { EMAIL, INSTAGRAM_URL, WHATSAPP_URL } from "@/lib/site";
 
 export function SiteFooter() {
   return (
-    <footer className="site-footer">
+    <FadeIn as="footer" className="site-footer">
       <div className="site-footer__main page-shell">
         <Link href="#inicio" className="site-footer__logo-link" aria-label="Voltar ao início">
           <Image
@@ -45,6 +46,6 @@ export function SiteFooter() {
         <span>Atuação em todo o Brasil</span>
         <span>© 2026 Advocacia Patrícia Vasconcelos. Todos os direitos reservados.</span>
       </div>
-    </footer>
+    </FadeIn>
   );
 }

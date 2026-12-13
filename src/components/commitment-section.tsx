@@ -2,6 +2,7 @@
 
 import { useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import Image from "next/image";
+import { FadeIn, Reveal, StaggerContainer, StaggerItem } from "@/components/motion-animations";
 
 const principles = [
   {
@@ -80,15 +81,16 @@ export function CommitmentSection() {
   return (
     <section className="commitment section-light" aria-labelledby="commitment-title">
       <div className="page-shell commitment__inner">
-        <header className="commitment__heading">
+        <FadeIn as="header" className="commitment__heading">
           <p className="eyebrow">Princípios do escritório</p>
           <h2 id="commitment-title">Nosso compromisso com você</h2>
           <p>Conheça os princípios que orientam nosso atendimento.</p>
-        </header>
+        </FadeIn>
 
-        <div className="commitment__tabs" role="tablist" aria-label="Princípios do atendimento">
+        <StaggerContainer className="commitment__tabs" role="tablist" aria-label="Princípios do atendimento">
           {principles.map((principle, index) => (
-            <button
+            <StaggerItem
+              as="button"
               aria-controls="commitment-panel"
               aria-selected={selected === index}
               className={`commitment__tab${selected === index ? " is-selected" : ""}`}
@@ -106,11 +108,12 @@ export function CommitmentSection() {
                 </svg>
               </span>
               <span>{principle.title}</span>
-            </button>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerContainer>
 
-        <div
+        <Reveal
+          as="div"
           aria-labelledby={`commitment-tab-${selected}`}
           className="commitment__panel"
           id="commitment-panel"
@@ -127,9 +130,10 @@ export function CommitmentSection() {
           <span className="commitment__position" aria-live="polite">
             {selected + 1} / {principles.length}
           </span>
-        </div>
+        </Reveal>
 
-        <a
+        <FadeIn
+          as="a"
           className="commitment__review"
           href={REVIEWS_URL}
           target="_blank"
@@ -152,7 +156,7 @@ export function CommitmentSection() {
             </span>
           </span>
           <span className="commitment__review-spacer" aria-hidden="true" />
-        </a>
+        </FadeIn>
       </div>
     </section>
   );

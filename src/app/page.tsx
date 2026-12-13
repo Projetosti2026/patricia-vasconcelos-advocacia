@@ -9,6 +9,14 @@ import {
 } from "@/lib/site";
 import { additionalPracticeAreas } from "@/lib/practice-areas";
 import { CommitmentSection } from "@/components/commitment-section";
+import {
+  FadeIn,
+  FloatingElement,
+  Reveal,
+  SlideIn,
+  StaggerContainer,
+  StaggerItem,
+} from "@/components/motion-animations";
 
 const practiceCards = [
   {
@@ -125,21 +133,21 @@ export default function Home() {
             className="hero__watermark-image"
           />
         </div>
-        <div className="hero__glow" aria-hidden="true" />
+        <FloatingElement className="hero__glow" aria-hidden="true" />
         <div className="hero__inner page-shell">
           <div className="hero__copy">
-            <p className="hero__eyebrow">
+            <FadeIn as="p" className="hero__eyebrow" delay={0.08}>
               <span aria-hidden="true" />
               ATENDIMENTO ONLINE EM TODO O BRASIL
-            </p>
-            <h1 id="hero-title">
+            </FadeIn>
+            <SlideIn as="h1" id="hero-title" delay={0.14}>
               Advocacia <em>Estratégica</em>
-            </h1>
-            <p className="hero__intro">
+            </SlideIn>
+            <FadeIn as="p" className="hero__intro" delay={0.28}>
               Orientação jurídica com análise individualizada, planejamento e atenção aos interesses
               de cada cliente.
-            </p>
-            <div className="hero__actions">
+            </FadeIn>
+            <SlideIn as="div" className="hero__actions" direction="right" delay={0.4}>
               <TrackedWhatsAppLink
                 className="button button--gold hero__contact-button"
                 href={WHATSAPP_URL}
@@ -151,17 +159,17 @@ export default function Home() {
               <a className="button button--outline hero__areas-button" href="#areas">
                 Áreas de atuação <span aria-hidden="true">↓</span>
               </a>
-            </div>
-            <div className="hero__signature">
+            </SlideIn>
+            <FadeIn as="div" className="hero__signature" delay={0.52}>
               <span className="hero__signature-line" aria-hidden="true" />
               <span>
                 Patricia Vasconcelos <small>Advocacia</small>
               </span>
-            </div>
+            </FadeIn>
           </div>
           <div className="hero__portrait-wrap">
             <div className="hero__portrait-frame" aria-hidden="true" />
-            <div className="hero__portrait">
+            <Reveal as="div" className="hero__portrait" distance={0} scale={0.985} delay={0.18}>
               <Image
                 src="/assets/foto-dra-patricia-original.jpeg"
                 alt="Fotografia profissional da Dra. Patricia Vasconcelos"
@@ -170,7 +178,7 @@ export default function Home() {
                 sizes="(max-width: 760px) 86vw, (max-width: 1100px) 42vw, 480px"
                 className="hero__portrait-image"
               />
-            </div>
+            </Reveal>
             <div className="hero__portrait-caption">
               <strong>Patrícia Vasconcelos | Advogada</strong>
               <span>Trabalhista • Previdenciário • Cível • Administrativo • Constitucional</span>
@@ -188,13 +196,13 @@ export default function Home() {
         aria-labelledby="institutional-title"
       >
         <div className="institutional__inner page-shell">
-          <p className="eyebrow">Atuação jurídica</p>
-          <div className="institutional__statement">
+          <FadeIn as="p" className="eyebrow">Atuação jurídica</FadeIn>
+          <SlideIn as="div" className="institutional__statement" direction="left">
             <h2 id="institutional-title">
               Uma atuação construída com <em>análise e estratégia</em>
             </h2>
             <p>{institutionalText}</p>
-          </div>
+          </SlideIn>
           <span className="institutional__ornament" aria-hidden="true">
             §
           </span>
@@ -203,7 +211,7 @@ export default function Home() {
 
       <section className="about section-dark" id="sobre" aria-labelledby="about-title">
         <div className="page-shell about__inner">
-          <div className="about__intro">
+          <SlideIn as="div" className="about__intro" direction="left">
             <p className="eyebrow eyebrow--gold">Sobre mim</p>
             <h2 id="about-title">
               Experiência que amplia <em>perspectivas</em>
@@ -228,8 +236,8 @@ export default function Home() {
                 <li>Direito Constitucional</li>
               </ul>
             </div>
-          </div>
-          <div className="experience-list" aria-label="Experiências profissionais">
+          </SlideIn>
+          <SlideIn as="div" className="experience-list" aria-label="Experiências profissionais" direction="right">
             {experiences.map((experience) => (
               <article className="experience-card" key={experience.name}>
                 <div>
@@ -242,39 +250,39 @@ export default function Home() {
                 <span className="experience-card__rule" aria-hidden="true" />
               </article>
             ))}
-          </div>
+          </SlideIn>
         </div>
       </section>
 
       <section className="practice section-light" id="areas" aria-labelledby="practice-title">
         <div className="page-shell">
-          <div className="section-heading section-heading--split">
+          <FadeIn as="div" className="section-heading section-heading--split">
             <div>
               <p className="eyebrow">Frentes de atuação</p>
               <h2 id="practice-title">
                 Direito em suas <em>múltiplas dimensões</em>
               </h2>
             </div>
-          </div>
-          <div className="practice-grid">
+          </FadeIn>
+          <StaggerContainer className="practice-grid">
             {practiceCards.map((card) => (
-              <a className="practice-card" href={card.href} key={card.title}>
+              <StaggerItem as="a" className="practice-card" href={card.href} key={card.title}>
                 <div className="practice-card__top">
                   <span className="practice-card__category">{card.category}</span>
                 </div>
-                <span className="practice-card__icon" aria-hidden="true">
+                <SlideIn as="span" className="practice-card__icon" aria-hidden="true" direction="left" distance={12}>
                   <svg viewBox="0 0 40 40" fill="none">
                     <path d={practiceIcons[card.icon]} />
                   </svg>
-                </span>
+                </SlideIn>
                 <h3>{card.title}</h3>
                 <p>{card.description}</p>
                 <span className="practice-card__action">
                   {card.action} <span aria-hidden="true">↗</span>
                 </span>
-              </a>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerContainer>
         </div>
       </section>
 
@@ -284,7 +292,7 @@ export default function Home() {
         aria-labelledby="previdencia-title"
       >
         <div className="page-shell previdencia__inner">
-          <div className="section-heading section-heading--dark">
+          <SlideIn as="div" className="section-heading section-heading--dark" direction="left">
             <p className="eyebrow eyebrow--gold">Área de atuação</p>
             <h2 id="previdencia-title">
               Direito <em>Previdenciário</em>
@@ -295,10 +303,10 @@ export default function Home() {
               direitos dos segurados, considerando as regras anteriores e posteriores à Reforma da
               Previdência, o direito adquirido e as regras de transição aplicáveis a cada caso.
             </p>
-          </div>
-          <div className="service-groups">
+          </SlideIn>
+          <StaggerContainer className="service-groups">
             {previdenciaryGroups.map((group, index) => (
-              <details className="service-group" key={group.title} open={index === 0}>
+              <StaggerItem as="details" className="service-group" key={group.title} open={index === 0}>
                 <summary>
                   <span className="service-group__number">0{index + 1}</span>
                   <span className="service-group__title">{group.title}</span>
@@ -314,9 +322,9 @@ export default function Home() {
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
-              </details>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerContainer>
         </div>
       </section>
 
@@ -331,14 +339,18 @@ export default function Home() {
             key={area.id}
           >
             <div className="page-shell legal-area__inner">
-              <div className={`legal-area__heading${isDark ? " legal-area__heading--dark" : ""}`}>
+              <SlideIn
+                as="div"
+                className={`legal-area__heading${isDark ? " legal-area__heading--dark" : ""}`}
+                direction="left"
+              >
                 <p className={`eyebrow${isDark ? " eyebrow--gold" : ""}`}>Área de atuação</p>
                 <h2 id={`${area.id}-title`}>{area.title}</h2>
                 <p>{area.description}</p>
-              </div>
-              <div className="service-groups">
+              </SlideIn>
+              <StaggerContainer className="service-groups">
                 {area.groups.map((group, groupIndex) => (
-                  <details className="service-group" key={group.title} open={groupIndex === 0}>
+                  <StaggerItem as="details" className="service-group" key={group.title} open={groupIndex === 0}>
                     <summary>
                       <span className="service-group__number">
                         {String(groupIndex + 1).padStart(2, "0")}
@@ -356,9 +368,9 @@ export default function Home() {
                         <li key={item}>{item}</li>
                       ))}
                     </ul>
-                  </details>
+                  </StaggerItem>
                 ))}
-              </div>
+              </StaggerContainer>
             </div>
           </section>
         );
@@ -376,7 +388,7 @@ export default function Home() {
           />
         </div>
         <div className="page-shell contact__inner">
-          <div className="contact__copy">
+          <SlideIn as="div" className="contact__copy" direction="left">
             <p className="eyebrow">Canais oficiais</p>
             <h2 id="contact-title">Vamos conversar?</h2>
             <p>Atendimento em todo o Brasil.</p>
@@ -388,8 +400,8 @@ export default function Home() {
             >
               Fale pelo WhatsApp <span aria-hidden="true">↗</span>
             </TrackedWhatsAppLink>
-          </div>
-          <div className="contact__details">
+          </SlideIn>
+          <SlideIn as="div" className="contact__details" direction="right">
             <TrackedWhatsAppLink
               className="contact-link"
               href={WHATSAPP_URL}
@@ -435,17 +447,17 @@ export default function Home() {
                 ↗
               </span>
             </a>
-          </div>
+          </SlideIn>
         </div>
       </section>
 
       <CommitmentSection />
 
       <section className="security section-dark" aria-labelledby="security-title">
-        <div className="page-shell security__inner">
-          <span className="security__icon" aria-hidden="true">
+        <Reveal as="div" className="page-shell security__inner">
+          <SlideIn as="span" className="security__icon" aria-hidden="true" direction="left" distance={14}>
             !
-          </span>
+          </SlideIn>
           <div>
             <p className="eyebrow eyebrow--gold">Segurança</p>
             <h2 id="security-title">Atenção aos canais oficiais</h2>
@@ -456,7 +468,7 @@ export default function Home() {
               autenticidade do contato pelos canais oficiais.
             </p>
           </div>
-        </div>
+        </Reveal>
       </section>
     </>
   );
